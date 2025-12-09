@@ -1,0 +1,20 @@
+[project]
+name = "assignment3"
+version = "0.1.0"
+description = "This file contains the code for multi agent Capstone project submission"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "guardrails-ai>=0.7.0",
+    "httpx>=0.28.1",
+    "logfire[httpx]>=4.16.0",
+    "mcp[cli]>=1.22.0",
+    "opik[cli]>=1.9.40",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.5",
+    "pydantic-ai>=1.27.0",
+    "pydantic-evals>=1.27.0",
+    "pyyaml>=6.0.3",
+    "questionary>=2.1.1",
+    "rich>=14.2.0",
+]

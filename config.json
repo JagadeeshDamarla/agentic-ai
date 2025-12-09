@@ -1,0 +1,8 @@
+{
+    "default_model" : "anthropic:claude-sonnet-4-5",
+    "architect_model" : "anthropic:claude-sonnet-4-5",
+    "coder_agent_model" : "anthropic:claude-sonnet-4-5",
+    "viz_agent_model" : "anthropic:claude-sonnet-4-5",
+    "history_agent_model" : "anthropic:claude-sonnet-4-5"
+
+}

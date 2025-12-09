@@ -1,0 +1,7 @@
+[
+  "Use the 'viridis' or 'magma' color maps for heatmaps",
+  "Always add a title and axis labels",
+  "Rotate x-axis labels 45 degrees if they are long text",
+  "Use 'seaborn-v0_8-darkgrid' style",
+  "Visualizations should be clear"
+]

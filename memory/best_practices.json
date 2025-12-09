@@ -1,0 +1,8 @@
+[
+  "Use 'polars' instead of 'pandas' for datasets larger than 1GB",
+  "Always type-hint function arguments and return values",
+  "Use f-strings for string interpolation",
+  "Prefer list comprehensions over for-loops where readable",
+  "The code provided should be readable",
+  "The code should be production ready"
+]

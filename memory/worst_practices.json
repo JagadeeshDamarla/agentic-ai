@@ -1,0 +1,6 @@
+[
+  "Do not use 'exec()' or 'eval()'",
+  "Avoid global variables",
+  "Don't use single letter variable names (like 'x', 'y') except in math coordinates",
+  "Never catch generic 'Exception' without logging it"
+]

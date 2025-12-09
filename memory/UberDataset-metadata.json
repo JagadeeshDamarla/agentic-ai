@@ -1,0 +1,41 @@
+{
+  "filename": "UberDataset.csv",
+  "overview": "Uber ride records for business trips tracking start/end times, locations, distances, and purposes",
+  "columns": {
+    "START_DATE": {
+      "name": "START_DATE",
+      "desc": "Date and time when ride started",
+      "data_type": "datetime"
+    },
+    "END_DATE": {
+      "name": "END_DATE",
+      "desc": "Date and time when ride ended",
+      "data_type": "datetime"
+    },
+    "CATEGORY": {
+      "name": "CATEGORY",
+      "desc": "Type of trip category",
+      "data_type": "categorical"
+    },
+    "START": {
+      "name": "START",
+      "desc": "Starting location of the ride",
+      "data_type": "text"
+    },
+    "STOP": {
+      "name": "STOP",
+      "desc": "Ending location of the ride",
+      "data_type": "text"
+    },
+    "MILES": {
+      "name": "MILES",
+      "desc": "Distance traveled in miles",
+      "data_type": "numerical"
+    },
+    "PURPOSE": {
+      "name": "PURPOSE",
+      "desc": "Business purpose for the trip",
+      "data_type": "categorical"
+    }
+  }
+}

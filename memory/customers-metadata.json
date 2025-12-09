@@ -1,0 +1,31 @@
+{
+  "filename": "customers.csv",
+  "overview": "Customer database containing identification, demographic, and geographic information for business clients across different market segments.",
+  "columns": {
+    "id": {
+      "name": "id",
+      "desc": "Unique customer identifier code",
+      "data_type": "categorical"
+    },
+    "name": {
+      "name": "name",
+      "desc": "Full name of the customer",
+      "data_type": "text"
+    },
+    "segment": {
+      "name": "segment",
+      "desc": "Customer market segment classification",
+      "data_type": "categorical"
+    },
+    "state": {
+      "name": "state",
+      "desc": "US state where customer is located",
+      "data_type": "categorical"
+    },
+    "city": {
+      "name": "city",
+      "desc": "City where customer is located",
+      "data_type": "categorical"
+    }
+  }
+}
